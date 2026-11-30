@@ -23,7 +23,7 @@ const MandelbrotSlide = () => {
                     </p>
 
                     <a
-                        href="https://github.com/OX-S/pyopengl-mandelbrot"
+                        href="https://github.com/FinnKliewer/pyopengl-mandelbrot"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="project-source-link mt-7 self-start"

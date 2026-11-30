@@ -30,7 +30,7 @@ const contactInfo = [
     },
     {
         id: 4,
-        href: "https://github.com/OX-S",
+        href: "https://github.com/FinnKliewer",
         icon: <FaGithub size={24} />,
         label: "GitHub",
         title: "GitHub Profile",
