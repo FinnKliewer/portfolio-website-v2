@@ -1,6 +1,6 @@
 const siteContent = {
     name: "Finn Kliewer",
-    gitHubLink: "https://github.com/OX-S",
+    gitHubLink: "https://github.com/FinnKliewer",
     linkedinLink: "https://www.linkedin.com/in/finnkliewer/",
     home: {
         subheading:

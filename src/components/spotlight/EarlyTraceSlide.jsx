@@ -37,7 +37,7 @@ const EarlyTraceSlide = () => {
 
                     <div className="project-action">
                         <a
-                            href="https://github.com/OX-S/early-trace"
+                            href="https://github.com/FinnKliewer/early-trace"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="project-source-link"
